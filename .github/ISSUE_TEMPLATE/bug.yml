@@ -1,0 +1,28 @@
+name: Bug report / 不具合報告
+description: Report a problem with BeFM
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach configuration files. Hide player IDs and server addresses in screenshots and logs.
+
+        設定ファイルは添付せず、画像やログのプレイヤーIDとサーバーアドレスは伏せてください。
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and environment / バージョンと環境
+      description: BeFM, Minecraft, LeviLamina, Windows, client or server, RakNet or relay
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce / 再現手順
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results / 期待した動作と実際の動作
+    validations:
+      required: true

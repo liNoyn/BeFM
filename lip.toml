@@ -1,0 +1,29 @@
+format = 4
+id = "github.com/liNoyn/BeFM"
+version = "0.1.0"
+
+[info]
+name = "BeFM"
+description = "Proximity voice chat for Minecraft Bedrock Edition"
+tags = ["voice-chat", "levilamina"]
+logo = "https://raw.githubusercontent.com/liNoyn/BeFM/refs/heads/main/assets/BeFM.png"
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = ">=26.60.13 <26.61.0"
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/BeFM-client.zip"]
+place = [{ src = "BeFM/", dest = "mods/BeFM/" }]
+
+[[variants.""]]
+side = "server"
+platform = "win-x64"
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = ">=26.60.13 <26.61.0"
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/BeFM-server.zip"]
+place = [{ src = "BeFM/", dest = "mods/BeFM/" }]

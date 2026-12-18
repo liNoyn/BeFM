@@ -49,6 +49,14 @@ Windows x64 版の LeviLamina で動作します。サーバーと、通話に�
 
 [導入手順](INSTALL.ja.md)
 
+## ビルド
+
+Windows x64 で Visual Studio 2022 の C++ 開発環境、LLVM、Git、CMake、Xmake、Python 3.11 以降、PowerShell 7 を用意します。リポジトリ直下で次のコマンドを実行すると、単体テスト後にクライアント、サーバー、リレーが `dist/` に生成されます。
+
+```powershell
+pwsh -File scripts/build-all.ps1
+```
+
 ## ライセンス
 
 BeFM 独自のコードには [GNU LGPL v3](LICENSE.md) または [GNU GPL v3](COPYING.md) のどちらかを選べます。ロゴとワードマークは対象外です。[第三者のソフトウェア](THIRD_PARTY_NOTICES.md) にはそれぞれのライセンスが適用されます。

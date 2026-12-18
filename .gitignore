@@ -1,0 +1,10 @@
+build/
+bin/
+dist/
+.xmake/
+.vs/
+.vscode/
+*.user
+*.pdb
+*.log
+__pycache__/

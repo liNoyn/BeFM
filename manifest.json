@@ -1,0 +1,7 @@
+{
+    "name": "BeFM",
+    "entry": "BeFM.dll",
+    "version": "0.1.0",
+    "type": "native",
+    "description": "BeFM proximity voice chat for Minecraft Bedrock (LeviLamina Server & Client)"
+}

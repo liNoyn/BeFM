@@ -1,0 +1,17 @@
+{
+  "svc.title.main": "BeFM",
+  "svc.title.settings": "Voice Settings",
+  "svc.title.groups": "Voice Groups",
+  "svc.title.create_group": "Create Voice Group",
+  "svc.title.player_volumes": "Player Volumes",
+  "svc.btn.settings": "Voice Settings",
+  "svc.btn.groups": "Voice Groups",
+  "svc.btn.player_volumes": "Adjust Player Volumes",
+  "svc.btn.mic_test": "Toggle Mic Test",
+  "svc.btn.create_group": "+ Create Group",
+  "svc.btn.leave_group": "Leave Current Group",
+  "svc.status.connected": "Connected",
+  "svc.status.disconnected": "Disconnected",
+  "svc.msg.muted_by_admin": "You have been muted by a server operator.",
+  "svc.msg.unmuted_by_admin": "Your server mute has been lifted."
+}

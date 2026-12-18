@@ -1,0 +1,17 @@
+{
+  "svc.title.main": "BeFM",
+  "svc.title.settings": "ボイス設定",
+  "svc.title.groups": "グループ通話",
+  "svc.title.create_group": "グループ作成",
+  "svc.title.player_volumes": "個別プレイヤー音量",
+  "svc.btn.settings": "ボイス設定",
+  "svc.btn.groups": "グループ通話",
+  "svc.btn.player_volumes": "個別プレイヤー音量・ミュート",
+  "svc.btn.mic_test": "マイクテスト切替",
+  "svc.btn.create_group": "+ 新規グループ作成",
+  "svc.btn.leave_group": "現在のグループから退出",
+  "svc.status.connected": "接続済み",
+  "svc.status.disconnected": "未接続",
+  "svc.msg.muted_by_admin": "サーバー管理者により強制ミュートされました。",
+  "svc.msg.unmuted_by_admin": "サーバー管理者によるミュートが解除されました。"
+}

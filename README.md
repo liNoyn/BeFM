@@ -43,6 +43,14 @@ If one player sounds too loud, open <kbd>J</kbd> → **Player Volumes** and sele
 
 Both the server and each voice chat client need LeviLamina on Windows x64. See the [installation guide](INSTALL.md).
 
+## Build
+
+On Windows x64, install Visual Studio 2022 with Desktop development with C++, LLVM, Git, CMake, Xmake, Python 3.11 or later and PowerShell 7. Run the following from the repository root to test and build the client, server and relay in `dist/`.
+
+```powershell
+pwsh -File scripts/build-all.ps1
+```
+
 ## License
 
 You can use BeFM’s original code under either the [GNU LGPL v3](LICENSE.md) or the [GNU GPL v3](COPYING.md). The logo and wordmarks are excluded. [Third-party components](THIRD_PARTY_NOTICES.md) retain their own licenses.

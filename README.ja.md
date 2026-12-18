@@ -47,4 +47,10 @@ BeFM は Minecraft Bedrock Edition 用の LeviLamina Mod です。近くのプ�
 
 Windows x64 版の LeviLamina で動作します。サーバーと、通話に参加する各プレイヤーのクライアントに BeFM を導入する必要があります。
 
-[利用条件](LICENSE)・[導入手順](INSTALL.ja.md)・[第三者ライセンス](THIRD_PARTY_NOTICES.md)
+[導入手順](INSTALL.ja.md)
+
+## ライセンス
+
+BeFM 独自のコードには [GNU LGPL v3](LICENSE.md) または [GNU GPL v3](COPYING.md) のどちらかを選べます。ロゴとワードマークは対象外です。[第三者のソフトウェア](THIRD_PARTY_NOTICES.md) にはそれぞれのライセンスが適用されます。
+
+[v0.1.0 の配布物には当時の利用条件が適用されます。](https://github.com/liNoyn/BeFM/blob/v0.1.0/LICENSE)

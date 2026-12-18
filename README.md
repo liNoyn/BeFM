@@ -41,4 +41,10 @@ If one player sounds too loud, open <kbd>J</kbd> → **Player Volumes** and sele
 
 ## Installation
 
-Both the server and each voice chat client need LeviLamina on Windows x64. See the [installation guide](INSTALL.md), [license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+Both the server and each voice chat client need LeviLamina on Windows x64. See the [installation guide](INSTALL.md).
+
+## License
+
+You can use BeFM’s original code under either the [GNU LGPL v3](LICENSE.md) or the [GNU GPL v3](COPYING.md). The logo and wordmarks are excluded. [Third-party components](THIRD_PARTY_NOTICES.md) retain their own licenses.
+
+The v0.1.0 binaries retain their [original terms](https://github.com/liNoyn/BeFM/blob/v0.1.0/LICENSE).

@@ -11,12 +11,6 @@ BeFM is a LeviLamina mod for Minecraft Bedrock Edition. Talk to nearby players a
 
 [Download](https://github.com/liNoyn/BeFM/releases/tag/v0.1.0) · [Installation](INSTALL.md) · [Troubleshooting](INSTALL.md#troubleshooting) · [Changelog](CHANGELOG.md)
 
-## Interface language
-
-BeFM checks Minecraft’s language each time you open the panel. **Auto** uses Japanese for Japanese and English for all other languages.
-
-To change an existing setting, press <kbd>J</kbd> → **Keys & Devices** → **Language**. Choose **Auto**, **English** or **日本語**, then select **Back to Settings** → **Done**.
-
 ## Microphone
 
 Hold <kbd>V</kbd> to talk. For voice activation, open settings with <kbd>J</kbd>, click **Push to Talk** to switch to **Voice Activation** and select **Done** to save.
